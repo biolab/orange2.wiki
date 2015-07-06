@@ -1,7 +1,7 @@
 # Installation Guide
 
 Go to http://orange.biolab.si/download/windows/ and download the latest
-'Snapshot with required libraries', save it and open/run the installer.
+'Full package', save it and open/run the installer.
 
 When/If asked by the installer to allow changes to your computer, choose Yes.
 
@@ -49,11 +49,15 @@ Double click it and wait for the program to open.
 ### I am using 64-bit Windows. What should I do?
 Use the same installer. It will install a 32-bit version of Python/Orange and 64-bit windows
 can run 32-bit applications, so everything should work as long as you do not mix the 32/64 bit
-Python/Orange.
+Python/Orange (for instance by selecting the default C:\\Python27 installation prefix if an
+64 bit Python is already installed in the same directory).
 
 Note that you can install 64 and 32 bit Python side by side simply by installing
 them into different directories (for instance \\Python27-32 and \\Python27-64), but make sure you
 select the right one when running/installing python programs/libraries.
 
 ### I am getting UnicodeDecodeError error messages when Opening/Saving a workflow file?
-Please report the error to the Orange development team.
+* Report the error to Orange developemnt team.
+* Avoid the use of non ASCII characters in path names and/or all text input controls (I know this is
+  completely inexcusable but full unicode support is out of scope for Orange 2, the situation
+  should be much improved in Orange 3).
