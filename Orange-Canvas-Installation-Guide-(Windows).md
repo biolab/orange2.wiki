@@ -18,7 +18,10 @@ Double click it and wait for the program to open.
 ## Frequently Asked Questions
 
 ### 'Orange Canvas' program does not start?
-1. Open the windows 'Command Prompt' and execute ```C:\\Python27\python.exe -m Orange.canvas -l3```
+1. Open the windows 'Command Prompt' and execute
+   ```
+   C:\Python27\python.exe -m Orange.OrangeCanvas -l3
+   ```
    (replace C:\\Python27 with the directory where you installed Python if you selected an alternative
    installation target path)
     * If the error is
