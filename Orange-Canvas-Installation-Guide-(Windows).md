@@ -57,7 +57,7 @@ them into different directories (for instance \\Python27-32 and \\Python27-64), 
 select the right one when running/installing python programs/libraries.
 
 ### I am getting UnicodeDecodeError error messages when Opening/Saving a workflow file?
-* Report the error to Orange developemnt team.
 * Avoid the use of non ASCII characters in path names and/or all text input controls (I know this is
   completely inexcusable but full unicode support is out of scope for Orange 2, the situation
   should be much improved in Orange 3).
+* Report the error to Orange developemnt team.
